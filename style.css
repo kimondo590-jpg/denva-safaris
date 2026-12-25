@@ -1,0 +1,650 @@
+
+/* Denva Safaris typography */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+}
+
+/* DENVA SAFARIS - BRAND STYLES */
+
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF9E9;
+    color: #242820;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+header {
+    background-color: #123B20;
+    padding: 20px 6%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #FFF9E9;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #C69A32;
+}
+
+.nav-button {
+    background-color: #C69A32;
+    color: #123B20;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Hero section */
+.hero {
+    min-height: 85vh;
+
+    background:
+        linear-gradient(
+         rgba(0, 0, 0, 0.48),
+         rgba(0, 0, 0, 0.55)
+          ),
+        
+        url("images/denva-safari-hero.png.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 60px 20px;
+    color: #FFF9E9;
+}
+
+section h2 {
+    color: #123B20;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #123B20;
+    color: #FFF9E9;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .nav-button {
+        margin-top: 10px;
+    }
+}
+
+.hero .button {
+    display: inline-block;
+    background: #C69A32;
+    color: #123B20;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+.hero-button {
+    display: inline-block;
+    width: fit-content;
+    padding: 15px 34px;
+    background: #C49A45;
+    color: #123B20;
+    border: 1px solid #C49A45;
+    border-radius: 3px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 24px;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background: transparent;
+    color: #FFF9E9;
+    border-color: #FFF9E9;
+}
+
+/* DESTINATIONS SECTION */
+
+.destinations {
+    padding: 90px 8%;
+    background: #FFF9E9;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.eyebrow {
+    color: #C49A45;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: #123B20;
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.section-heading > p:last-child {
+    color: #666;
+    line-height: 1.7;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    min-height: 320px;
+    background: #123B20;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.05);
+}
+
+.destination-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 20px 22px;
+    text-align: left;
+    color: white;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+}
+
+.destination-info h3 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.destination-info p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ABOUT DENVA SECTION */
+.about {
+    padding: 100px 10%;
+    background: #123B20;
+    color: #FFF9E9;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 780px;
+    margin: auto;
+}
+
+.about-content h2 {
+    font-size: 45px;
+    margin: 15px 0 25px;
+}
+
+.about-content p:not(.eyebrow) {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #E5E0D4;
+    margin-bottom: 18px;
+}
+
+.about-content .hero-button {
+    margin-top: 20px;
+}
+
+.experience-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700 !important;
+    color: #123B20;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+    text-shadow: 0.3px 0 currentColor;
+}
+
+
+/* PREMIUM DENVA EXPERIENCE CARDS */
+.experiences {
+    padding: 100px 8%;
+    background: #F7F3E8;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.experience-card {
+    background: #FFFFFF;
+    padding: 38px 32px;
+    border: 1px solid #E5D8B8;
+    border-bottom: 4px solid #C49A45;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(18, 59, 32, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(18, 59, 32, 0.13);
+}
+
+.experience-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* DENVA CONTACT SECTION */
+.contact {
+    padding: 100px 8%;
+    background: #FFF9E9;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 55px;
+    max-width: 1100px;
+    margin: 50px auto 0;
+    align-items: start;
+}
+
+.contact-info {
+    background: #123B20;
+    color: #FFF9E9;
+    padding: 45px 35px;
+    border-radius: 5px;
+}
+
+.contact-info h3,
+.contact-form h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #E5E0D4;
+}
+
+.contact-info h4 {
+    color: #C49A45;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.contact-form {
+    background: #FFFFFF;
+    padding: 40px;
+    border: 1px solid #E5D8B8;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(18, 59, 32, 0.07);
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #123B20;
+    margin: 15px 0 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 13px;
+    border: 1px solid #DDD5C5;
+    border-radius: 3px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #C49A45;
+}
+
+.contact-form button {
+    margin-top: 25px;
+    padding: 16px;
+    background: #123B20;
+    color: #FFF9E9;
+    border: 1px solid #123B20;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #C49A45;
+    border-color: #C49A45;
+    color: #123B20;
+}
+
+/* FOOTER LOGO SIZE */
+.footer-brand img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* CENTRE THE FOOTER */
+.footer-container {
+    text-align: center;
+    justify-items: center;
+}
+
+.footer-brand,
+.footer-links,
+.footer-contact {
+    text-align: center;
+}
+
+.footer-brand img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+
+/* DENVA MISSION AND VISION */
+
+.mission-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.mission-box,
+.vision-box {
+    padding: 35px;
+    border: 1px solid rgba(201, 166, 93, 0.5);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    text-align: left;
+}
+
+.mission-box h3,
+.vision-box h3 {
+    color: #d6b56d;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.mission-box p,
+.vision-box p {
+    color: #ffffff;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .mission-vision {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .mission-box,
+    .vision-box {
+        padding: 25px;
+    }
+}
+
+
+/* DENVA APPROACH AND PROMISE */
+
+.approach-promise {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.approach-box,
+.promise-box {
+    padding: 30px;
+    border: 1px solid rgba(201, 166, 93, 0.5);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    text-align: left;
+}
+
+.approach-box h3,
+.promise-box h3 {
+    color: #d6b56d;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.approach-box p,
+.promise-box p {
+    color: #ffffff;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .approach-promise {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+
+/* GUEST EXPERIENCES */
+.guest-experiences {
+    padding: 80px 8%;
+    background: #102d27;
+    text-align: center;
+    color: #ffffff;
+}
+
+.guest-experiences .section-heading h2 {
+    color: #d6b56d;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.guest-experiences .section-heading p {
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.guest-message {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px 25px;
+    border: 1px solid rgba(214, 181, 109, 0.5);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.guest-message h3 {
+    color: #d6b56d;
+    margin-bottom: 15px;
+}
+
+.guest-message p {
+    line-height: 1.9;
+}
+
+
+
+/* SOCIAL MEDIA LINKS */
+.social-links {
+    margin-top: 20px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.social-links a {
+    color: #d6b56d;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 8px;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+
+/* FLOATING WHATSAPP BUTTON */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: #ffffff;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 9999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    background: #128C7E;
+    transform: translateY(-4px);
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        bottom: 15px;
+        right: 15px;
+    }
+}
